@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site da Nicole</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: linear-gradient(to right, #ffb6c1, #ff69b4);
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            padding: 40px;
+        }
+        h1 {
+            font-size: 2.5em;
+        }
+        p {
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bem-vindo ao site da Nicole!</h1>
+        <p>Esse é o projeto da Nicole na Alura 🚀</p>
+    </header>
+</body>
+</html>
